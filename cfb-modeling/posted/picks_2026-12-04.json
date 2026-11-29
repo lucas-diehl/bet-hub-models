@@ -1,0 +1,85 @@
+{
+  "contract_version": "1.0",
+  "source": "cfb-modeling",
+  "sport": "cfb",
+  "slate_date": "2026-12-04",
+  "generated_at": "2026-11-29T21:05:38Z",
+  "model_version": "ppp-ppd-2026",
+  "mode": "PAPER",
+  "event_context": "Week 14",
+  "notes": "UNDER-only totals + early-season 4th-down ATS. PAPER: forward-validating.",
+  "bets": [
+    {
+      "bet_id": "cfb-modeling-2026-wk14-texastech-utah-atsopen",
+      "event": "Texas Tech @ Utah",
+      "event_start": "2026-12-05T01:00:00Z",
+      "market": "spread",
+      "selection": "Utah",
+      "side": "home",
+      "line": -2.5,
+      "odds_american": -110,
+      "book": "DraftKings",
+      "model_prob": 0.58,
+      "market_prob": 0.5238,
+      "edge": 0.0562,
+      "ev_pct": 0.1072,
+      "stake_units": 3,
+      "confidence": "high",
+      "tags": [
+        "OPEN_ATS",
+        "fav"
+      ],
+      "details": {
+        "proj_margin": 7.1,
+        "open_spread": -2.5,
+        "edge_pts": 4.6,
+        "dvoa_consensus": "5/5",
+        "p_line": 0.512,
+        "opened": "2026-11-27T21:46:12Z",
+        "week": 14,
+        "status": "paper",
+        "prob_source": "empirical_insample",
+        "mechanism": "PPD projection vs the FROZEN opening line, gated on >=3/5 independently-built DVOA ratings agreeing on the side. Edge exists at the OPEN only (fully encompassed by the true close); post-2023 regime-dependent, monitor decay",
+        "posted_spread": -2.5,
+        "min_line": -4.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk14-jacksonvillestate-liberty-atsopen",
+      "event": "Jacksonville State @ Liberty",
+      "event_start": "2026-12-05T00:00:00Z",
+      "market": "spread",
+      "selection": "Jacksonville State",
+      "side": "away",
+      "line": 13.5,
+      "odds_american": -110,
+      "book": "DraftKings",
+      "model_prob": 0.58,
+      "market_prob": 0.5238,
+      "edge": 0.0562,
+      "ev_pct": 0.1072,
+      "stake_units": 1,
+      "confidence": "low",
+      "tags": [
+        "OPEN_ATS",
+        "dog",
+        "experimental",
+        "lowvote"
+      ],
+      "details": {
+        "proj_margin": 3.5,
+        "open_spread": -13.5,
+        "edge_pts": 10,
+        "dvoa_consensus": "1/5",
+        "p_line": 0.502,
+        "opened": "2026-11-29T21:04:12Z",
+        "week": 14,
+        "status": "paper",
+        "prob_source": "empirical_insample",
+        "mechanism": "Low-consensus/high-edge tier: PPD projection vs the FROZEN opening line, votes==1/5 but edge>=4pts. Ad hoc OOS check (2024-2025): 56.6% win, p=0.23 vs breakeven -- not statistically confirmed, added 2026-11-01 on owner's call for more volume. Track separately.",
+        "posted_spread": 13.5,
+        "min_line": 11.5
+      }
+    }
+  ]
+}

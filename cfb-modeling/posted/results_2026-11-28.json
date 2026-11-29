@@ -3,8 +3,20 @@
   "source": "cfb-modeling",
   "sport": "cfb",
   "slate_date": "2026-11-28",
-  "graded_at": "2026-11-28T20:42:50Z",
+  "graded_at": "2026-11-29T21:05:36Z",
   "results": [
+    {
+      "bet_id": "cfb-modeling-2026-wk13-georgiatech-georgia-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0677,
+      "pnl_units": -3,
+      "actual": {
+        "actual_margin": 63,
+        "cover_line": 34.5,
+        "closing_line": 37.5
+      }
+    },
     {
       "bet_id": "cfb-modeling-2026-wk13-louisville-kentucky-atsopen",
       "result": "loss",
@@ -15,6 +27,42 @@
         "actual_margin": 3,
         "cover_line": 1.5,
         "closing_line": -3
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-baylor-houston-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0227,
+      "pnl_units": -1,
+      "actual": {
+        "actual_margin": 3,
+        "cover_line": -4.5,
+        "closing_line": -3.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-kansasstate-iowastate-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.034,
+      "pnl_units": -1,
+      "actual": {
+        "actual_margin": 18,
+        "cover_line": 4.5,
+        "closing_line": 6
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-sandiegostate-washingtonstate-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0.1335,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": 6,
+        "cover_line": 2.5,
+        "closing_line": -3.5
       }
     },
     {
@@ -30,6 +78,54 @@
       }
     },
     {
+      "bet_id": "cfb-modeling-2026-wk13-uab-northtexas-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": -0.034,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": 15,
+        "cover_line": -4.5,
+        "closing_line": -3
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-nevada-unlv-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0227,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": 20,
+        "cover_line": -4.5,
+        "closing_line": -3.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-troy-arkansasstate-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0,
+      "pnl_units": 1.82,
+      "actual": {
+        "actual_margin": 14,
+        "cover_line": -3.5,
+        "closing_line": -3.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-coastalcarolina-jamesmadison-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0.0453,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": 56,
+        "cover_line": -15.5,
+        "closing_line": -17.5
+      }
+    },
+    {
       "bet_id": "cfb-modeling-2026-wk13-louisianatech-georgiasouthern-atsopen",
       "result": "loss",
       "closing_odds_american": -110,
@@ -37,6 +133,90 @@
       "pnl_units": -3,
       "actual": {
         "actual_margin": 38,
+        "cover_line": 2.5,
+        "closing_line": 1.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-louisiana-georgiastate-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0.034,
+      "pnl_units": 2.73,
+      "actual": {
+        "actual_margin": -2,
+        "cover_line": 6,
+        "closing_line": 4.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-kennesawstate-westernkentucky-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0227,
+      "pnl_units": -3,
+      "actual": {
+        "actual_margin": -4,
+        "cover_line": 2.5,
+        "closing_line": 3.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-liberty-missouristate-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.1119,
+      "pnl_units": -1,
+      "actual": {
+        "actual_margin": -23,
+        "cover_line": 14.5,
+        "closing_line": 19.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-samhouston-floridainternational-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0227,
+      "pnl_units": -3,
+      "actual": {
+        "actual_margin": 12,
+        "cover_line": 11.5,
+        "closing_line": 12.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-southcarolina-clemson-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0677,
+      "pnl_units": 2.73,
+      "actual": {
+        "actual_margin": 4,
+        "cover_line": 4,
+        "closing_line": 7
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-arizonastate-arizona-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0.0453,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": 21,
+        "cover_line": -7.5,
+        "closing_line": -9.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk13-oregonstate-fresnostate-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0.0227,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": -28,
         "cover_line": 2.5,
         "closing_line": 1.5
       }
