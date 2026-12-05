@@ -1,0 +1,45 @@
+{
+  "contract_version": "1.0",
+  "source": "cfb-modeling",
+  "sport": "cfb",
+  "slate_date": "2026-12-04",
+  "graded_at": "2026-12-05T21:04:57Z",
+  "results": [
+    {
+      "bet_id": "cfb-modeling-2026-wk14-texastech-utah-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": -0.0227,
+      "pnl_units": -3,
+      "actual": {
+        "actual_margin": 1,
+        "cover_line": -2.5,
+        "closing_line": -1.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk14-jacksonvillestate-liberty-atsopen",
+      "result": "win",
+      "closing_odds_american": -110,
+      "clv_pct": 0,
+      "pnl_units": 0.91,
+      "actual": {
+        "actual_margin": -3,
+        "cover_line": 13.5,
+        "closing_line": 13.5
+      }
+    },
+    {
+      "bet_id": "cfb-modeling-2026-wk14-louisianatech-georgiasouthern-atsopen",
+      "result": "loss",
+      "closing_odds_american": -110,
+      "clv_pct": 0,
+      "pnl_units": -3,
+      "actual": {
+        "actual_margin": 24,
+        "cover_line": 3.5,
+        "closing_line": 3.5
+      }
+    }
+  ]
+}
