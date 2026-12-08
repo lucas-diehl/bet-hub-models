@@ -48,14 +48,45 @@ card <- readr::read_csv(card_path, show_col_types = FALSE)
 if (nrow(card)) card <- card |> dplyr::filter(as.character(as.Date(.data$game_date)) == target_day)
 cat("Card rows for this game day:", nrow(card), "\n")
 
+## BUG FOUND 2026-12-08 (JSN anytime-TD, 2026-12-07 DAL @ SEA MNF, staked after
+## kickoff): the day-scope filter above matches any row whose CALENDAR DAY is
+## target_day, with no check of the actual kickoff clock time - a day with a
+## game at 1pm and another at 8pm is "today" for both the whole afternoon and
+## the whole evening. td-refresh reruns scripts/15 twice daily (~08:13/13:13
+## ET) and can newly qualify a player (odds/edge moved, injury news) hours
+## after an earlier game on the same day has already kicked off; any publish
+## run after that - scheduled or workflow_dispatch - staked it anyway, with
+## nothing checking whether the specific game was still pregame. Same root
+## cause as the 2026-11-08 Chase Brown incident (see void_bet.ts), never
+## actually fixed then. scheduled_kickoff (real UTC kickoff, carried from
+## odds_api.R through R/touchdown_features.R's build_td_prop_board()) lets us
+## gate on the one thing that actually matters: has THIS game started yet.
+now_utc <- lubridate::now(tzone = "UTC")
+if (!"scheduled_kickoff" %in% names(card)) card$scheduled_kickoff <- NA_character_
+card <- card |>
+  dplyr::mutate(
+    kickoff_utc = suppressWarnings(lubridate::ymd_hms(.data$scheduled_kickoff, tz = "UTC")),
+    # Unknown kickoff is treated as NOT pregame (fail closed) - staking blind on
+    # whether a game already started is exactly the failure this gate exists to
+    # prevent, so a missing/unparseable timestamp excludes the row rather than
+    # waving it through.
+    is_pregame = !is.na(.data$kickoff_utc) & .data$kickoff_utc > now_utc
+  )
+live_or_unknown <- card |> dplyr::filter(!.data$is_pregame)
+if (nrow(live_or_unknown)) {
+  cat("Excluding", nrow(live_or_unknown), "row(s) whose game has already started (or has no kickoff time):\n")
+  print(as.data.frame(live_or_unknown |> dplyr::select("event", "player", "scheduled_kickoff")))
+}
+
 # --------------------------------------------------------------------------
-# Anytime touchdown candidates: CORE and EXPANDED tiers only, this day only.
+# Anytime touchdown candidates: CORE and EXPANDED tiers only, this day only,
+# pregame only.
 #
 # strategy_tier already encodes every selection rule (core_edge/expanded_edge,
 # the low-total/TE/heavy-favorite/WR situational gates, and the WR odds-cap /
 # RB edge-floor added 2026-10-13) - see R/touchdown_deploy.R prepare_td_2026_
-# bet_card(). This script applies no additional filtering beyond the day scope
-# and the permitted-book check.
+# bet_card(). This script applies no additional filtering beyond the day
+# scope, the pregame gate above, and the permitted-book check.
 # --------------------------------------------------------------------------
 
 td_candidates <- list()
@@ -64,7 +95,8 @@ core <- if (nrow(card)) {
     dplyr::filter(
       tolower(dplyr::coalesce(.data$strategy_tier, "")) %in% c("core", "expanded"),
       is.finite(.data$best_american_odds),
-      tolower(.data$best_book) %in% tolower(unname(feed_books()))
+      tolower(.data$best_book) %in% tolower(unname(feed_books())),
+      .data$is_pregame
     )
 } else card
 

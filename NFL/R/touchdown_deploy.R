@@ -843,6 +843,10 @@ empty_td_2026_board <- function() {
     season = integer(),
     week = integer(),
     game_id = character(),
+    # ISO-8601 UTC kickoff, carried from odds_api.R's flatten_anytime_td_payload()
+    # through build_td_prop_board()'s summarise()s - scripts/90 refuses to stake
+    # any row whose kickoff has already passed (see that script for why).
+    scheduled_kickoff = character(),
     player_id = character(),
     player = character(),
     position = character(),

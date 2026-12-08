@@ -365,6 +365,10 @@ build_td_prop_board <- function(odds, player_features, player_directory = NULL) 
         .data$snapshot_lead_minutes,
         na.rm = TRUE
       ),
+      # Carried through so scripts/90 can refuse to stake a game that has
+      # already kicked off - dropped here otherwise, since summarise() keeps
+      # only what it's told to.
+      scheduled_kickoff = dplyr::first(.data$scheduled_kickoff),
       .groups = "drop"
     )
 
@@ -490,6 +494,7 @@ build_td_prop_board <- function(odds, player_features, player_directory = NULL) 
         .data$snapshot_lead_minutes,
         na.rm = TRUE
       ),
+      scheduled_kickoff = dplyr::first(.data$scheduled_kickoff),
       .groups = "drop"
     )
 
@@ -518,6 +523,7 @@ build_td_prop_board <- function(odds, player_features, player_directory = NULL) 
         .data$snapshot_lead_minutes,
         na.rm = TRUE
       ),
+      scheduled_kickoff = dplyr::first(.data$scheduled_kickoff),
       .groups = "drop"
     )
 
