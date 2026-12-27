@@ -8,7 +8,7 @@
   "season": 2026,
   "week": 16,
   "slate_date": "2026-12-27",
-  "generated_at": "2026-12-26T21:46:10Z",
+  "generated_at": "2026-12-27T17:12:20Z",
   "n_players": 400,
   "players": [
     {
@@ -949,8 +949,8 @@
       "stack_scale": 1,
       "ppr_low": 9.8474,
       "ppr_high": 24.5252,
-      "p_zero": 0.0852,
-      "injury_status": "NONE",
+      "p_zero": 0.2272,
+      "injury_status": "Questionable",
       "sim_sd": null,
       "components": {
         "pass_yds": 0,
@@ -4546,8 +4546,8 @@
       "stack_scale": 1,
       "ppr_low": 2.84,
       "ppr_high": 16.7189,
-      "p_zero": 0.0984,
-      "injury_status": "NONE",
+      "p_zero": 0.2746,
+      "injury_status": "Questionable",
       "sim_sd": null,
       "components": {
         "pass_yds": 0,
@@ -5437,8 +5437,8 @@
       "stack_scale": 1,
       "ppr_low": 2.9495,
       "ppr_high": 14.4667,
-      "p_zero": 0.2178,
-      "injury_status": "Questionable",
+      "p_zero": 0.97,
+      "injury_status": "Out",
       "sim_sd": null,
       "components": {
         "pass_yds": 0,
@@ -7516,8 +7516,8 @@
       "stack_scale": 1,
       "ppr_low": 0,
       "ppr_high": 13.4852,
-      "p_zero": 0.0852,
-      "injury_status": "NONE",
+      "p_zero": 0.97,
+      "injury_status": "Out",
       "sim_sd": null,
       "components": {
         "pass_yds": 0,
